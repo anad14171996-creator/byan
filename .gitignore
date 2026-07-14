@@ -1,0 +1,7 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Claude Code local/machine-specific settings (not the shared skill configs)
+.claude/settings.local.json
+.agents/settings.local.json
